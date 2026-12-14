@@ -1,0 +1,12 @@
+node_modules
+dist
+.vite
+__pycache__
+.venv
+*.pyc
+.pytest_cache
+data/*.jsonl
+data/*.pkl
+data/**/*.parquet
+checkpoints/*.pt
+*.tsbuildinfo
